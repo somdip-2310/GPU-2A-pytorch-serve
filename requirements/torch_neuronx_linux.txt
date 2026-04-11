@@ -3,4 +3,4 @@
 torch==2.1.2+cpu
 torchvision==0.16.2+cpu
 torchtext==0.16.2
-torchaudio==2.1.2+cpu
+torchaudio==2.11.0+cpu
